@@ -59,11 +59,11 @@ export function MovieModal({ movie, onClose }: MovieModalProps) {
         )}
         <div className={styles.content}>
           <h2 id={titleId} className={styles.title}>
-            Movie title
+            {movie.title}
           </h2>
-          <p className={styles.overview}>Movie overview</p>
+          <p className={styles.overview}>{movie.overview}</p>
           <p>
-            <strong>Release Date:</strong> 2026-10-26
+            <strong>{movie.release_date} Date:</strong> 2026-10-26
           </p>
           <p>
             <strong>Rating:</strong> {movie.vote_average.toFixed(1)}/10
