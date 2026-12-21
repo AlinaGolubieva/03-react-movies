@@ -63,7 +63,7 @@ export function MovieModal({ movie, onClose }: MovieModalProps) {
           </h2>
           <p className={styles.overview}>{movie.overview}</p>
           <p>
-            <strong>{movie.release_date} Date:</strong> 2026-10-26
+            <strong>Release Date:</strong> {movie.release_date}
           </p>
           <p>
             <strong>Rating:</strong> {movie.vote_average.toFixed(1)}/10
